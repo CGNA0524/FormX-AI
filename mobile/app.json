@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "FormX AI",
+    "slug": "formx-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "formx",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F4F6F7",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "FormX AI requires camera access for real-time computer vision pose estimation, repetition counting, and posture feedback."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#C9E8F4"
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "package": "ai.formx.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow FormX AI to access your camera to analyze workout form and count repetitions in real time."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
